@@ -1,0 +1,7 @@
+Voix française « Estelle », Kyutai Pocket TTS
+Modèle : kyutai/pocket-tts-without-voice-cloning, languages/french, révision 1e08e6a23401048648a9fdcfde2f89348215c2a7
+Auteur : Kyutai. Licence : Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Voix « Estelle » : enregistrement de Kyutai, CC0, https://huggingface.co/kyutai/tts-voices
+Graphe ONNX : export de KevinAHM/pocket-tts-onnx (allemand, 6 couches), CC BY 4.0
+Modifications faites pour Omni AI : poids français placés dans ce graphe, mots en 8 bits (int8), mémoire de la voix en 16 bits.
+Kyutai et KevinAHM ne sont pas liés à Omni AI et ne le soutiennent pas.
